@@ -111,6 +111,8 @@ section.featured-landmark {
   color: var(--alternate-text);
   overflow: hidden;
   place-items: center;
+  display: flex;
+  flex-direction: column;
 }
 
 
@@ -123,7 +125,7 @@ section.featured-landmark {
 }
 
 .landmark h3 {
-  width: 80%;
+  width: 95%; 
   text-align: center;
   color: var(--alternate-text);
 }

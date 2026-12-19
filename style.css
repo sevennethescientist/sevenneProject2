@@ -29,8 +29,9 @@ h1 {
   font-family: var(--headings-family);
   font-weight: 400;
   line-height: var(--line-height-headings);
-  font-size: var(--text-size-3xl);
+  font-size: clamp(var(--text-size-xl), 7vw, var(--text-size-3xl));
   text-align: left;
+  max-width: 100%;
 }
 
 h2 {
@@ -246,15 +247,17 @@ section.landmark-intro {
 
 /* Applies to tablets and laptop screens */
 @media (min-width: 600px) {
+
+  
   .landmark-information {
-    margin-left: var(--space-16);
-    margin-right: var(--space-16);
+    margin-left: 4rem;
+    margin-right: 4rem;
   }
 
   .landmark-more-images {
     display: grid;
-    padding: var(--space-16);
-    grid-gap: var(--grid-gap);
+    padding: 4rem;
+    grid-gap: 1rem;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 
     figure {
@@ -266,14 +269,15 @@ section.landmark-intro {
 }
 
 @media (min-width: 1800px) {
+
    .landmark-information {
-    margin-left: var(--space-16);
-    margin-right: var(--space-16);
+    margin-left: 4rem;
+    margin-right: 4rem;
   }
 
   .landmark-more-images {
     display: grid;
-    grid-gap: var(--grid-gap);
+    grid-gap: 1rem;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 
     figure {

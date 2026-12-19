@@ -173,6 +173,21 @@ section.landmark-intro {
   background-color: var(--alternate-background);
 }
 
+/* Updated styles for the landmark-intro heading */
+.landmark-intro h1 {
+  color: var(--alternate-text);
+} 
+
+.landmark-intro a {
+  color: var(--alternate-action);
+  transition: .2s ease;
+  font-size: var(--text-size-md);
+}
+
+.landmark-intro a:hover {
+  color: var(--alternate-action-hover);
+}
+
 .landmark-intro figure {
   margin-inline-start: var(--space-2);
   margin-inline-end: var(--space-2);

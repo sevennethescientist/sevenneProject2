@@ -2,7 +2,7 @@
 version: 2
 project: 2
 name: "NYC Landmarks"
-description: "It should feel like the city is placed underwater in a colorful, vibrant ocean."
+description: "It should feel calming to the eye. This is for people visiting New York City and want quick access to a variety of attractions."
 tokensFile: "tokens.css"
 colors:
   defaultText: "var(--primary-text)"
@@ -61,7 +61,7 @@ layout:
 
 ## Overview
 
-It should feel like the city is placed underwater in a colorful, vibrant ocean.
+It should feel calming to the eye. This is for people visiting New York City and want quick access to a variety of attractions.
 
 This guide describes the choices in tokens.css. Use the CSS variables above rather than copying their values. Keep design.md and tokens.css in your project folder, and link tokens.css before your own stylesheet on every page. Add page-specific styling in your own stylesheet.
 

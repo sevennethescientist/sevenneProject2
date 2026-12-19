@@ -2,6 +2,12 @@
 @import url('./tokens.css');
 
 /* basic responsive image css */
+header {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+}
+
 body {
   background-color: var(--primary-background);
   color: var(--primary-text);

@@ -36,6 +36,7 @@ header {
 /* The site-title width is otherwise set to 100vw by style.css. */
 .topbar .site-title {
   width: auto;
+  background: transparent;
 }
 
 /* Hamburger button */
